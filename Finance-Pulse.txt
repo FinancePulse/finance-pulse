@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Finance Pulse | Live Gold, Silver, Forex & Crypto Prices</title>
+
+<meta name="description" content="Finance Pulse provides live Gold, Silver, Forex, and Cryptocurrency prices, market news, and investing guides.">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<h2 class="logo">Finance Pulse</h2>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Gold</a>
+<a href="#">Silver</a>
+<a href="#">Forex</a>
+<a href="#">Crypto</a>
+<a href="#">News</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Track Live Gold, Silver, Forex & Crypto Prices</h1>
+
+<p>
+
+Stay updated with real-time market prices,
+financial news,
+investment guides,
+and trading insights.
+
+</p>
+
+<a href="#" class="btn">
+
+Explore Market
+
+</a>
+
+</div>
+
+</section>
+
+<section class="market">
+
+<div class="container">
+
+<h2>Live Market Overview</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🥇 Gold</h3>
+
+<h1 id="goldPrice">Loading...</h1>
+
+</div>
+
+<div class="card">
+
+<h3>🥈 Silver</h3>
+
+<h1 id="silverPrice">Loading...</h1>
+
+</div>
+
+<div class="card">
+
+<h3>₿ Bitcoin</h3>
+
+<h1 id="btcPrice">Loading...</h1>
+
+</div>
+
+<div class="card">
+
+<h3>💱 EUR/USD</h3>
+
+<h1 id="eurusd">Loading...</h1>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<div class="container">
+
+<h2>Why Finance Pulse?</h2>
+
+<p>
+
+Finance Pulse helps traders and investors stay informed with live prices, market analysis, educational guides, and financial news—all in one place.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 Finance Pulse. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
